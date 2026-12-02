@@ -12,8 +12,9 @@ from common import (
 )
 
 GRAM_MODEL_PATH = BASE_DIR / "best_gramstain.pt"
+LOGO_SCALE = 0.6  # size of the logos compared with the other apps (smaller number = smaller logos)
 
-setup_page("i3L Gram Staining Detection", "i3L AI-based Gram Staining Detection")
+setup_page("i3L Gram Staining Detection", "i3L AI-based Gram Staining Detection", logo_scale=LOGO_SCALE)
 
 
 def class_probabilities(result, top_k=5):
