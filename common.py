@@ -16,7 +16,7 @@ HEADER_IMAGE_PATHS = (
 LOGO_HEIGHT_PX = 140  # display height of the i3L logo
 HEADER_GAP_PX = 3  # vertical space between the logo and the two images
 HEADER_IMAGE_HEIGHT_PX = 200  # display height of the two images (smaller number = smaller images)
-HEADER_ROW_GAP_PX = 720  # horizontal space between the two images
+HEADER_ROW_GAP_PX = 1000  # horizontal space between the two images
 
 
 def setup_page(page_title, heading, logo_scale=1.0):
